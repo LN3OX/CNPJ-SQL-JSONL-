@@ -1,0 +1,1022 @@
+[
+    {
+        "codigo":0,
+        "nome":"COLIS POSTAUX"
+    },
+    {
+        "codigo":13,
+        "nome":"AFEGANISTAO"
+    },
+    {
+        "codigo":17,
+        "nome":"ALBANIA"
+    },
+    {
+        "codigo":20,
+        "nome":"ALBORAN-PEREJIL,ILHAS"
+    },
+    {
+        "codigo":23,
+        "nome":"ALEMANHA"
+    },
+    {
+        "codigo":25,
+        "nome":"ALEMANHA, REP. DEMOCRATICA DA"
+    },
+    {
+        "codigo":31,
+        "nome":"BURKINA FASO"
+    },
+    {
+        "codigo":37,
+        "nome":"ANDORRA"
+    },
+    {
+        "codigo":40,
+        "nome":"ANGOLA"
+    },
+    {
+        "codigo":41,
+        "nome":"ANGUILLA"
+    },
+    {
+        "codigo":43,
+        "nome":"ANTIGUA E BARBUDA"
+    },
+    {
+        "codigo":47,
+        "nome":"ANTILHAS HOLANDESAS"
+    },
+    {
+        "codigo":53,
+        "nome":"ARABIA SAUDITA"
+    },
+    {
+        "codigo":59,
+        "nome":"ARGELIA"
+    },
+    {
+        "codigo":63,
+        "nome":"ARGENTINA"
+    },
+    {
+        "codigo":64,
+        "nome":"ARMENIA, REPUBLICA DA"
+    },
+    {
+        "codigo":65,
+        "nome":"ARUBA"
+    },
+    {
+        "codigo":69,
+        "nome":"AUSTRALIA"
+    },
+    {
+        "codigo":72,
+        "nome":"AUSTRIA"
+    },
+    {
+        "codigo":73,
+        "nome":"AZERBAIJAO, REPUBLICA DO"
+    },
+    {
+        "codigo":77,
+        "nome":"BAHAMAS"
+    },
+    {
+        "codigo":80,
+        "nome":"Bahrein, Ilhas"
+    },
+    {
+        "codigo":81,
+        "nome":"BANGLADESH"
+    },
+    {
+        "codigo":83,
+        "nome":"BARBADOS"
+    },
+    {
+        "codigo":85,
+        "nome":"BIELO-RUSSIA (BELARUS) REP. DA"
+    },
+    {
+        "codigo":87,
+        "nome":"BELGICA"
+    },
+    {
+        "codigo":88,
+        "nome":"BELISE"
+    },
+    {
+        "codigo":90,
+        "nome":"BERMUDAS"
+    },
+    {
+        "codigo":93,
+        "nome":"Mianmar (Birmânia)"
+    },
+    {
+        "codigo":97,
+        "nome":"BOLIVIA"
+    },
+    {
+        "codigo":98,
+        "nome":"Bosnia-Herzegovina (Republica da)"
+    },
+    {
+        "codigo":100,
+        "nome":"ZONA FRANCA DE MANAUS"
+    },
+    {
+        "codigo":101,
+        "nome":"BOTSUANA"
+    },
+    {
+        "codigo":105,
+        "nome":"BRASIL"
+    },
+    {
+        "codigo":106,
+        "nome":"BRASIL (AFRETAMENTO)"
+    },
+    {
+        "codigo":108,
+        "nome":"BRUNEI"
+    },
+    {
+        "codigo":111,
+        "nome":"BULGARIA"
+    },
+    {
+        "codigo":115,
+        "nome":"BURUNDI"
+    },
+    {
+        "codigo":119,
+        "nome":"BUTAO"
+    },
+    {
+        "codigo":127,
+        "nome":"Cabo Verde,República de"
+    },
+    {
+        "codigo":131,
+        "nome":"CACHEMIRA"
+    },
+    {
+        "codigo":137,
+        "nome":"CAYMAN,ILHAS"
+    },
+    {
+        "codigo":141,
+        "nome":"CAMBOJA"
+    },
+    {
+        "codigo":145,
+        "nome":"CAMAROES"
+    },
+    {
+        "codigo":149,
+        "nome":"CANADA"
+    },
+    {
+        "codigo":152,
+        "nome":"CANAL (ILHAS NORMANDAS)"
+    },
+    {
+        "codigo":153,
+        "nome":"CASAQUISTAO, REPUBLICA DO"
+    },
+    {
+        "codigo":154,
+        "nome":"CATAR"
+    },
+    {
+        "codigo":158,
+        "nome":"CHILE"
+    },
+    {
+        "codigo":160,
+        "nome":"China, República Popular"
+    },
+    {
+        "codigo":161,
+        "nome":"FORMOSA (PROVINCIA DA CHINA)"
+    },
+    {
+        "codigo":163,
+        "nome":"CHIPRE"
+    },
+    {
+        "codigo":165,
+        "nome":"COCOS (KEELING),ILHAS"
+    },
+    {
+        "codigo":169,
+        "nome":"COLOMBIA"
+    },
+    {
+        "codigo":173,
+        "nome":"COMORES, ILHAS"
+    },
+    {
+        "codigo":177,
+        "nome":"CONGO"
+    },
+    {
+        "codigo":183,
+        "nome":"COOK, ILHAS"
+    },
+    {
+        "codigo":187,
+        "nome":"Coréia, Rep.Pop.Democrática"
+    },
+    {
+        "codigo":190,
+        "nome":"COREIA REPUBLICA DA"
+    },
+    {
+        "codigo":193,
+        "nome":"COSTA DO MARFIM"
+    },
+    {
+        "codigo":195,
+        "nome":"CROACIA, REPUBLICA DA"
+    },
+    {
+        "codigo":196,
+        "nome":"COSTA RICA"
+    },
+    {
+        "codigo":198,
+        "nome":"COVEITE"
+    },
+    {
+        "codigo":199,
+        "nome":"CUBA"
+    },
+    {
+        "codigo":229,
+        "nome":"BENIN"
+    },
+    {
+        "codigo":232,
+        "nome":"DINAMARCA"
+    },
+    {
+        "codigo":235,
+        "nome":"DOMINICA"
+    },
+    {
+        "codigo":237,
+        "nome":"DUBAI"
+    },
+    {
+        "codigo":239,
+        "nome":"EQUADOR"
+    },
+    {
+        "codigo":240,
+        "nome":"EGITO"
+    },
+    {
+        "codigo":244,
+        "nome":"EMIRADOS ARABES UNIDOS"
+    },
+    {
+        "codigo":245,
+        "nome":"ESPANHA"
+    },
+    {
+        "codigo":246,
+        "nome":"ESLOVENIA, REPUBLICA DA"
+    },
+    {
+        "codigo":247,
+        "nome":"ESLOVACA, REPUBLICA"
+    },
+    {
+        "codigo":249,
+        "nome":"ESTADOS UNIDOS"
+    },
+    {
+        "codigo":251,
+        "nome":"ESTONIA, REPUBLICA DA"
+    },
+    {
+        "codigo":253,
+        "nome":"ETIOPIA"
+    },
+    {
+        "codigo":255,
+        "nome":"FALKLAND (ILHAS MALVINAS)"
+    },
+    {
+        "codigo":259,
+        "nome":"FEROE, ILHAS"
+    },
+    {
+        "codigo":263,
+        "nome":"FEZZAN"
+    },
+    {
+        "codigo":267,
+        "nome":"FILIPINAS"
+    },
+    {
+        "codigo":271,
+        "nome":"FINLANDIA"
+    },
+    {
+        "codigo":275,
+        "nome":"FRANCA"
+    },
+    {
+        "codigo":281,
+        "nome":"GABAO"
+    },
+    {
+        "codigo":285,
+        "nome":"GAMBIA"
+    },
+    {
+        "codigo":289,
+        "nome":"GANA"
+    },
+    {
+        "codigo":291,
+        "nome":"GEORGIA, REPUBLICA DA"
+    },
+    {
+        "codigo":293,
+        "nome":"GIBRALTAR"
+    },
+    {
+        "codigo":297,
+        "nome":"GRANADA"
+    },
+    {
+        "codigo":301,
+        "nome":"GRECIA"
+    },
+    {
+        "codigo":305,
+        "nome":"GROENLANDIA"
+    },
+    {
+        "codigo":309,
+        "nome":"GUADALUPE"
+    },
+    {
+        "codigo":313,
+        "nome":"GUAM"
+    },
+    {
+        "codigo":317,
+        "nome":"GUATEMALA"
+    },
+    {
+        "codigo":325,
+        "nome":"GUIANA FRANCESA"
+    },
+    {
+        "codigo":329,
+        "nome":"GUINE, REPUBLICA DA"
+    },
+    {
+        "codigo":331,
+        "nome":"GUINE-EQUATORIAL"
+    },
+    {
+        "codigo":334,
+        "nome":"GUINE BISSAU"
+    },
+    {
+        "codigo":337,
+        "nome":"GUIANA"
+    },
+    {
+        "codigo":341,
+        "nome":"HAITI"
+    },
+    {
+        "codigo":345,
+        "nome":"HONDURAS"
+    },
+    {
+        "codigo":351,
+        "nome":"HONG-KONG"
+    },
+    {
+        "codigo":355,
+        "nome":"HUNGRIA"
+    },
+    {
+        "codigo":357,
+        "nome":"IEMEN, REPUBLICA DO"
+    },
+    {
+        "codigo":358,
+        "nome":"IEMEN DEMOCRATICO"
+    },
+    {
+        "codigo":361,
+        "nome":"INDIA"
+    },
+    {
+        "codigo":365,
+        "nome":"INDONESIA"
+    },
+    {
+        "codigo":369,
+        "nome":"IRAQUE"
+    },
+    {
+        "codigo":372,
+        "nome":"Irã, República Islamica do"
+    },
+    {
+        "codigo":375,
+        "nome":"IRLANDA"
+    },
+    {
+        "codigo":379,
+        "nome":"ISLANDIA"
+    },
+    {
+        "codigo":383,
+        "nome":"ISRAEL"
+    },
+    {
+        "codigo":386,
+        "nome":"ITALIA"
+    },
+    {
+        "codigo":388,
+        "nome":"Sérvia E Montenegro(Iugoslávia,Rep. Fede"
+    },
+    {
+        "codigo":391,
+        "nome":"JAMAICA"
+    },
+    {
+        "codigo":395,
+        "nome":"JAMMU"
+    },
+    {
+        "codigo":399,
+        "nome":"JAPAO"
+    },
+    {
+        "codigo":403,
+        "nome":"JORDANIA"
+    },
+    {
+        "codigo":411,
+        "nome":"KIRIBATI"
+    },
+    {
+        "codigo":420,
+        "nome":"LAOS, REP. POP. E DEMOCR. DO"
+    },
+    {
+        "codigo":423,
+        "nome":"LEBUAN(ILHA)"
+    },
+    {
+        "codigo":426,
+        "nome":"LESOTO"
+    },
+    {
+        "codigo":427,
+        "nome":"LETONIA, REPUBLICA DA"
+    },
+    {
+        "codigo":431,
+        "nome":"LIBANO"
+    },
+    {
+        "codigo":434,
+        "nome":"LIBERIA"
+    },
+    {
+        "codigo":438,
+        "nome":"LIBIA"
+    },
+    {
+        "codigo":440,
+        "nome":"LIECHTENSTEIN"
+    },
+    {
+        "codigo":442,
+        "nome":"LITUANIA, REPUBLICA DA"
+    },
+    {
+        "codigo":445,
+        "nome":"LUXEMBURGO"
+    },
+    {
+        "codigo":447,
+        "nome":"MACAU"
+    },
+    {
+        "codigo":450,
+        "nome":"MADAGASCAR"
+    },
+    {
+        "codigo":455,
+        "nome":"MALAISIA"
+    },
+    {
+        "codigo":458,
+        "nome":"MALAVI"
+    },
+    {
+        "codigo":461,
+        "nome":"MALDIVAS"
+    },
+    {
+        "codigo":464,
+        "nome":"MALI"
+    },
+    {
+        "codigo":467,
+        "nome":"MALTA"
+    },
+    {
+        "codigo":472,
+        "nome":"MARIANAS DO NORTE"
+    },
+    {
+        "codigo":474,
+        "nome":"MARROCOS"
+    },
+    {
+        "codigo":476,
+        "nome":"MARSHALL, ILHA"
+    },
+    {
+        "codigo":477,
+        "nome":"MARTINICA"
+    },
+    {
+        "codigo":485,
+        "nome":"MAURICIO"
+    },
+    {
+        "codigo":488,
+        "nome":"MAURITANIA"
+    },
+    {
+        "codigo":493,
+        "nome":"MEXICO"
+    },
+    {
+        "codigo":494,
+        "nome":"MOLDAVIA (MOLDAVA),REP. DA"
+    },
+    {
+        "codigo":495,
+        "nome":"MONACO"
+    },
+    {
+        "codigo":497,
+        "nome":"MONGOLIA"
+    },
+    {
+        "codigo":499,
+        "nome":"MICRONESIA, EST.FED.DA"
+    },
+    {
+        "codigo":501,
+        "nome":"MONSERRAT"
+    },
+    {
+        "codigo":505,
+        "nome":"MOCAMBIQUE"
+    },
+    {
+        "codigo":507,
+        "nome":"NAMIBIA"
+    },
+    {
+        "codigo":508,
+        "nome":"NAURU"
+    },
+    {
+        "codigo":511,
+        "nome":"Christmas,Ilhas (Navidad)"
+    },
+    {
+        "codigo":517,
+        "nome":"NEPAL"
+    },
+    {
+        "codigo":521,
+        "nome":"NICARAGUA"
+    },
+    {
+        "codigo":525,
+        "nome":"NIGER"
+    },
+    {
+        "codigo":528,
+        "nome":"NIGERIA"
+    },
+    {
+        "codigo":531,
+        "nome":"NIUE"
+    },
+    {
+        "codigo":535,
+        "nome":"NORFOLK, ILHA"
+    },
+    {
+        "codigo":538,
+        "nome":"NORUEGA"
+    },
+    {
+        "codigo":542,
+        "nome":"NOVA CALEDONIA"
+    },
+    {
+        "codigo":545,
+        "nome":"PAPUA NOVA GUINE"
+    },
+    {
+        "codigo":548,
+        "nome":"NOVA ZELANDIA"
+    },
+    {
+        "codigo":551,
+        "nome":"VANUATU"
+    },
+    {
+        "codigo":556,
+        "nome":"OMA"
+    },
+    {
+        "codigo":563,
+        "nome":"Pacífico, Ilhas do (Administ.dos Eua)"
+    },
+    {
+        "codigo":566,
+        "nome":"Pacífico, Ilhas do"
+    },
+    {
+        "codigo":569,
+        "nome":"PACIF. ILHAS TERR. USA"
+    },
+    {
+        "codigo":573,
+        "nome":"Países Baixos (Holanda)"
+    },
+    {
+        "codigo":575,
+        "nome":"PALAU, REPUBLICA DO"
+    },
+    {
+        "codigo":576,
+        "nome":"PAQUISTAO"
+    },
+    {
+        "codigo":580,
+        "nome":"PANAMA"
+    },
+    {
+        "codigo":583,
+        "nome":"PAPUA, TERRITORIO DE"
+    },
+    {
+        "codigo":586,
+        "nome":"PARAGUAI"
+    },
+    {
+        "codigo":589,
+        "nome":"PERU"
+    },
+    {
+        "codigo":593,
+        "nome":"PITCAIRN, ILHA DE"
+    },
+    {
+        "codigo":599,
+        "nome":"POLINESIA FRANCESA"
+    },
+    {
+        "codigo":603,
+        "nome":"POLONIA"
+    },
+    {
+        "codigo":607,
+        "nome":"PORTUGAL"
+    },
+    {
+        "codigo":611,
+        "nome":"PORTO RICO"
+    },
+    {
+        "codigo":623,
+        "nome":"QUENIA"
+    },
+    {
+        "codigo":625,
+        "nome":"QUIRGUIZIA, REPUBLICA DA"
+    },
+    {
+        "codigo":628,
+        "nome":"REINO UNIDO"
+    },
+    {
+        "codigo":640,
+        "nome":"REPUBLICA CENTRO AFRICANA"
+    },
+    {
+        "codigo":647,
+        "nome":"REPUBLICA DOMINICANA"
+    },
+    {
+        "codigo":660,
+        "nome":"REUNIAO"
+    },
+    {
+        "codigo":665,
+        "nome":"ZIMBABUE"
+    },
+    {
+        "codigo":666,
+        "nome":"COMUNIDADE ECONOMICA EUROPEIA"
+    },
+    {
+        "codigo":670,
+        "nome":"ROMENIA"
+    },
+    {
+        "codigo":675,
+        "nome":"RUANDA"
+    },
+    {
+        "codigo":676,
+        "nome":"RUSSIA, FEDERACAO DA"
+    },
+    {
+        "codigo":677,
+        "nome":"SALOMAO, ILHAS"
+    },
+    {
+        "codigo":685,
+        "nome":"SAARA OCIDENTAL"
+    },
+    {
+        "codigo":687,
+        "nome":"EL SALVADOR"
+    },
+    {
+        "codigo":690,
+        "nome":"SAMOA"
+    },
+    {
+        "codigo":691,
+        "nome":"SOMOA AMERICANA"
+    },
+    {
+        "codigo":695,
+        "nome":"SAO CRISTOVAO E NEVES"
+    },
+    {
+        "codigo":697,
+        "nome":"SAN MARINO"
+    },
+    {
+        "codigo":700,
+        "nome":"SAO PEDRO E MIQUELLON"
+    },
+    {
+        "codigo":705,
+        "nome":"SAO VICENTE E GRANADINAS"
+    },
+    {
+        "codigo":710,
+        "nome":"SANTA HELENA"
+    },
+    {
+        "codigo":715,
+        "nome":"SANTA LUCIA"
+    },
+    {
+        "codigo":720,
+        "nome":"SAO TOME E PRINCIPE"
+    },
+    {
+        "codigo":728,
+        "nome":"SENEGAL"
+    },
+    {
+        "codigo":731,
+        "nome":"SEYCHELLES"
+    },
+    {
+        "codigo":735,
+        "nome":"SERRA LEOA"
+    },
+    {
+        "codigo":738,
+        "nome":"SIKKIM"
+    },
+    {
+        "codigo":741,
+        "nome":"CINGAPURA"
+    },
+    {
+        "codigo":744,
+        "nome":"SIRIA, REP. ARABE DA"
+    },
+    {
+        "codigo":748,
+        "nome":"SOMALIA"
+    },
+    {
+        "codigo":750,
+        "nome":"SRI-LANKA"
+    },
+    {
+        "codigo":754,
+        "nome":"SUAZILANDIA"
+    },
+    {
+        "codigo":756,
+        "nome":"AFRICA DO SUL"
+    },
+    {
+        "codigo":759,
+        "nome":"SUDAO"
+    },
+    {
+        "codigo":764,
+        "nome":"SUECIA"
+    },
+    {
+        "codigo":767,
+        "nome":"SUICA"
+    },
+    {
+        "codigo":770,
+        "nome":"SURINAME"
+    },
+    {
+        "codigo":772,
+        "nome":"TADJIQUISTAO, REPUBLICA DO"
+    },
+    {
+        "codigo":776,
+        "nome":"TAILANDIA"
+    },
+    {
+        "codigo":780,
+        "nome":"TANZANIA"
+    },
+    {
+        "codigo":782,
+        "nome":"Território Britânico no Oceano Índico"
+    },
+    {
+        "codigo":783,
+        "nome":"DJIBUTI"
+    },
+    {
+        "codigo":785,
+        "nome":"TERR. ALTA COMISS. PAC. OCEAN."
+    },
+    {
+        "codigo":788,
+        "nome":"CHADE"
+    },
+    {
+        "codigo":790,
+        "nome":"TCHECOSLOVAQUIA"
+    },
+    {
+        "codigo":791,
+        "nome":"THECA, REPUBLICA"
+    },
+    {
+        "codigo":795,
+        "nome":"TIMOR ORIENTAL"
+    },
+    {
+        "codigo":800,
+        "nome":"TOGO"
+    },
+    {
+        "codigo":805,
+        "nome":"TOQUELAU"
+    },
+    {
+        "codigo":810,
+        "nome":"TONGA"
+    },
+    {
+        "codigo":815,
+        "nome":"TRINIDAD E TOBAGO"
+    },
+    {
+        "codigo":820,
+        "nome":"TUNISIA"
+    },
+    {
+        "codigo":823,
+        "nome":"TURCAS E CAICOS, ILHAS"
+    },
+    {
+        "codigo":824,
+        "nome":"Turcomenistão, República do"
+    },
+    {
+        "codigo":827,
+        "nome":"TURQUIA"
+    },
+    {
+        "codigo":828,
+        "nome":"TUVALU"
+    },
+    {
+        "codigo":831,
+        "nome":"UCRANIA"
+    },
+    {
+        "codigo":833,
+        "nome":"UGANDA"
+    },
+    {
+        "codigo":840,
+        "nome":"U.R.S.S."
+    },
+    {
+        "codigo":845,
+        "nome":"URUGUAI"
+    },
+    {
+        "codigo":847,
+        "nome":"UZBEQUISTAO, REPUBLICA DO"
+    },
+    {
+        "codigo":848,
+        "nome":"VATICANO, CIDADE DO (SANTA SE)"
+    },
+    {
+        "codigo":850,
+        "nome":"VENEZUELA"
+    },
+    {
+        "codigo":855,
+        "nome":"VIETNAME DO NORTE"
+    },
+    {
+        "codigo":858,
+        "nome":"VIETNA"
+    },
+    {
+        "codigo":863,
+        "nome":"VIRGENS, ILHAS (BRITANICAS)"
+    },
+    {
+        "codigo":866,
+        "nome":"VIRGENS, ILHAS (EUA)"
+    },
+    {
+        "codigo":870,
+        "nome":"FIJI"
+    },
+    {
+        "codigo":875,
+        "nome":"WALLIS E FUTURNA, ILHAS"
+    },
+    {
+        "codigo":888,
+        "nome":"ZAIRE"
+    },
+    {
+        "codigo":890,
+        "nome":"ZAMBIA"
+    },
+    {
+        "codigo":895,
+        "nome":"ZONA DO CANAL DO PANAMA"
+    },
+    {
+        "codigo":990,
+        "nome":"PROV. DE NAVIOS E AERONAVES"
+    },
+    {
+        "codigo":997,
+        "nome":"NAO DECLARADOS"
+    },
+    {
+        "codigo":998,
+        "nome":"NAO DECLARADO PRELIMINAR"
+    },
+    {
+        "codigo":999,
+        "nome":"NAO DECLARADOS"
+    }
+]

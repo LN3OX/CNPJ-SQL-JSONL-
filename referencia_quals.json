@@ -1,0 +1,274 @@
+[
+    {
+        "codigo":0,
+        "nome":"Não informada"
+    },
+    {
+        "codigo":5,
+        "nome":"Administrador"
+    },
+    {
+        "codigo":8,
+        "nome":"Conselheiro de Administração"
+    },
+    {
+        "codigo":9,
+        "nome":"Curador"
+    },
+    {
+        "codigo":10,
+        "nome":"Diretor"
+    },
+    {
+        "codigo":11,
+        "nome":"Interventor"
+    },
+    {
+        "codigo":12,
+        "nome":"Inventariante"
+    },
+    {
+        "codigo":13,
+        "nome":"Liquidante"
+    },
+    {
+        "codigo":14,
+        "nome":"Mãe"
+    },
+    {
+        "codigo":15,
+        "nome":"Pai"
+    },
+    {
+        "codigo":16,
+        "nome":"Presidente"
+    },
+    {
+        "codigo":17,
+        "nome":"Procurador"
+    },
+    {
+        "codigo":18,
+        "nome":"Secretário"
+    },
+    {
+        "codigo":19,
+        "nome":"Síndico (Condomínio)"
+    },
+    {
+        "codigo":20,
+        "nome":"Sociedade Consorciada"
+    },
+    {
+        "codigo":21,
+        "nome":"Sociedade Filiada"
+    },
+    {
+        "codigo":22,
+        "nome":"Sócio"
+    },
+    {
+        "codigo":23,
+        "nome":"Sócio Capitalista"
+    },
+    {
+        "codigo":24,
+        "nome":"Sócio Comanditado"
+    },
+    {
+        "codigo":25,
+        "nome":"Sócio Comanditário"
+    },
+    {
+        "codigo":26,
+        "nome":"Sócio de Indústria"
+    },
+    {
+        "codigo":28,
+        "nome":"Sócio-Gerente"
+    },
+    {
+        "codigo":29,
+        "nome":"Sócio Incapaz ou Relat.Incapaz (exceto menor)"
+    },
+    {
+        "codigo":30,
+        "nome":"Sócio Menor (Assistido\/Representado)"
+    },
+    {
+        "codigo":31,
+        "nome":"Sócio Ostensivo"
+    },
+    {
+        "codigo":32,
+        "nome":"Tabelião"
+    },
+    {
+        "codigo":33,
+        "nome":"Tesoureiro"
+    },
+    {
+        "codigo":34,
+        "nome":"Titular de Empresa Individual Imobiliária"
+    },
+    {
+        "codigo":35,
+        "nome":"Tutor"
+    },
+    {
+        "codigo":37,
+        "nome":"Sócio Pessoa Jurídica Domiciliado no Exterior"
+    },
+    {
+        "codigo":38,
+        "nome":"Sócio Pessoa Física Residente no Exterior"
+    },
+    {
+        "codigo":39,
+        "nome":"Diplomata"
+    },
+    {
+        "codigo":40,
+        "nome":"Cônsul"
+    },
+    {
+        "codigo":41,
+        "nome":"Representante de Organização Internacional"
+    },
+    {
+        "codigo":42,
+        "nome":"Oficial de Registro"
+    },
+    {
+        "codigo":43,
+        "nome":"Responsável"
+    },
+    {
+        "codigo":46,
+        "nome":"Ministro de Estado das Relações Exteriores"
+    },
+    {
+        "codigo":47,
+        "nome":"Sócio Pessoa Física Residente no Brasil"
+    },
+    {
+        "codigo":48,
+        "nome":"Sócio Pessoa Jurídica Domiciliado no Brasil"
+    },
+    {
+        "codigo":49,
+        "nome":"Sócio-Administrador"
+    },
+    {
+        "codigo":50,
+        "nome":"Empresário"
+    },
+    {
+        "codigo":51,
+        "nome":"Candidato a cargo Político Eletivo"
+    },
+    {
+        "codigo":52,
+        "nome":"Sócio com Capital"
+    },
+    {
+        "codigo":53,
+        "nome":"Sócio sem Capital"
+    },
+    {
+        "codigo":54,
+        "nome":"Fundador"
+    },
+    {
+        "codigo":55,
+        "nome":"Sócio Comanditado Residente no Exterior"
+    },
+    {
+        "codigo":56,
+        "nome":"Sócio Comanditário Pessoa Física Residente no Exterior"
+    },
+    {
+        "codigo":57,
+        "nome":"Sócio Comanditário Pessoa Jurídica Domiciliado no Exterior"
+    },
+    {
+        "codigo":58,
+        "nome":"Sócio Comanditário Incapaz"
+    },
+    {
+        "codigo":59,
+        "nome":"Produtor Rural"
+    },
+    {
+        "codigo":60,
+        "nome":"Cônsul Honorário"
+    },
+    {
+        "codigo":61,
+        "nome":"Responsável indígena"
+    },
+    {
+        "codigo":62,
+        "nome":"Representante da Instituição Extraterritorial"
+    },
+    {
+        "codigo":63,
+        "nome":"Cotas em Tesouraria"
+    },
+    {
+        "codigo":64,
+        "nome":"Administrador Judicial"
+    },
+    {
+        "codigo":65,
+        "nome":"Titular Pessoa Física Residente ou Domiciliado no Brasil"
+    },
+    {
+        "codigo":66,
+        "nome":"Titular Pessoa Física Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":67,
+        "nome":"Titular Pessoa Física Incapaz ou Relativamente Incapaz (exceto menor)"
+    },
+    {
+        "codigo":68,
+        "nome":"Titular Pessoa Física Menor (Assistido\/Representado)"
+    },
+    {
+        "codigo":69,
+        "nome":"Beneficiário Final"
+    },
+    {
+        "codigo":70,
+        "nome":"Administrador Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":71,
+        "nome":"Conselheiro de Administração Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":72,
+        "nome":"Diretor Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":73,
+        "nome":"Presidente Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":74,
+        "nome":"Sócio-Administrador Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":75,
+        "nome":"Fundador Residente ou Domiciliado no Exterior"
+    },
+    {
+        "codigo":78,
+        "nome":"Titular Pessoa Jurídica Domiciliada no Brasil"
+    },
+    {
+        "codigo":79,
+        "nome":"Titular Pessoa Jurídica Domiciliada no Exterior"
+    }
+]

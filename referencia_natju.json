@@ -1,0 +1,366 @@
+[
+    {
+        "codigo":0,
+        "nome":"Natureza Jurídica não informada"
+    },
+    {
+        "codigo":1015,
+        "nome":"Órgão Público do Poder Executivo Federal"
+    },
+    {
+        "codigo":1023,
+        "nome":"Órgão Público do Poder Executivo Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1031,
+        "nome":"Órgão Público do Poder Executivo Municipal"
+    },
+    {
+        "codigo":1040,
+        "nome":"Órgão Público do Poder Legislativo Federal"
+    },
+    {
+        "codigo":1058,
+        "nome":"Órgão Público do Poder Legislativo Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1066,
+        "nome":"Órgão Público do Poder Legislativo Municipal"
+    },
+    {
+        "codigo":1074,
+        "nome":"Órgão Público do Poder Judiciário Federal"
+    },
+    {
+        "codigo":1082,
+        "nome":"Órgão Público do Poder Judiciário Estadual"
+    },
+    {
+        "codigo":1104,
+        "nome":"Autarquia Federal"
+    },
+    {
+        "codigo":1112,
+        "nome":"Autarquia Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1120,
+        "nome":"Autarquia Municipal"
+    },
+    {
+        "codigo":1139,
+        "nome":"Fundação Pública de Direito Público Federal"
+    },
+    {
+        "codigo":1147,
+        "nome":"Fundação Pública de Direito Público Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1155,
+        "nome":"Fundação Pública de Direito Público Municipal"
+    },
+    {
+        "codigo":1163,
+        "nome":"Órgão Público Autônomo Federal"
+    },
+    {
+        "codigo":1171,
+        "nome":"Órgão Público Autônomo Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1180,
+        "nome":"Órgão Público Autônomo Municipal"
+    },
+    {
+        "codigo":1198,
+        "nome":"Comissão Polinacional"
+    },
+    {
+        "codigo":1210,
+        "nome":"Consórcio Público de Direito Público (Associação Pública)"
+    },
+    {
+        "codigo":1228,
+        "nome":"Consórcio Público de Direito Privado"
+    },
+    {
+        "codigo":1236,
+        "nome":"Estado ou Distrito Federal"
+    },
+    {
+        "codigo":1244,
+        "nome":"Município"
+    },
+    {
+        "codigo":1252,
+        "nome":"Fundação Pública de Direito Privado Federal"
+    },
+    {
+        "codigo":1260,
+        "nome":"Fundação Pública de Direito Privado Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1279,
+        "nome":"Fundação Pública de Direito Privado Municipal"
+    },
+    {
+        "codigo":1287,
+        "nome":"Fundo Público da Administração Indireta Federal"
+    },
+    {
+        "codigo":1295,
+        "nome":"Fundo Público da Administração Indireta Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1309,
+        "nome":"Fundo Público da Administração Indireta Municipal"
+    },
+    {
+        "codigo":1317,
+        "nome":"Fundo Público da Administração Direta Federal"
+    },
+    {
+        "codigo":1325,
+        "nome":"Fundo Público da Administração Direta Estadual ou do Distrito Federal"
+    },
+    {
+        "codigo":1333,
+        "nome":"Fundo Público da Administração Direta Municipal"
+    },
+    {
+        "codigo":1341,
+        "nome":"União"
+    },
+    {
+        "codigo":1350,
+        "nome":"ENTIDADE PÚBLICA SOB REGIME ESPECIAL"
+    },
+    {
+        "codigo":2011,
+        "nome":"Empresa Pública"
+    },
+    {
+        "codigo":2038,
+        "nome":"Sociedade de Economia Mista"
+    },
+    {
+        "codigo":2046,
+        "nome":"Sociedade Anônima Aberta"
+    },
+    {
+        "codigo":2054,
+        "nome":"Sociedade Anônima Fechada"
+    },
+    {
+        "codigo":2062,
+        "nome":"Sociedade Empresária Limitada"
+    },
+    {
+        "codigo":2070,
+        "nome":"Sociedade Empresária em Nome Coletivo"
+    },
+    {
+        "codigo":2089,
+        "nome":"Sociedade Empresária em Comandita Simples"
+    },
+    {
+        "codigo":2097,
+        "nome":"Sociedade Empresária em Comandita por Ações"
+    },
+    {
+        "codigo":2100,
+        "nome":"Sociedade Mercantil de Capital e Indústria"
+    },
+    {
+        "codigo":2127,
+        "nome":"Sociedade em Conta de Participação"
+    },
+    {
+        "codigo":2135,
+        "nome":"Empresário (Individual)"
+    },
+    {
+        "codigo":2143,
+        "nome":"Cooperativa"
+    },
+    {
+        "codigo":2151,
+        "nome":"Consórcio de Sociedades"
+    },
+    {
+        "codigo":2160,
+        "nome":"Grupo de Sociedades"
+    },
+    {
+        "codigo":2178,
+        "nome":"Estabelecimento, no Brasil, de Sociedade Estrangeira"
+    },
+    {
+        "codigo":2194,
+        "nome":"Estabelecimento, no Brasil, de Empresa Binacional Argentino-Brasileira"
+    },
+    {
+        "codigo":2216,
+        "nome":"Empresa Domiciliada no Exterior"
+    },
+    {
+        "codigo":2224,
+        "nome":"Clube\/Fundo de Investimento"
+    },
+    {
+        "codigo":2232,
+        "nome":"Sociedade Simples Pura"
+    },
+    {
+        "codigo":2240,
+        "nome":"Sociedade Simples Limitada"
+    },
+    {
+        "codigo":2259,
+        "nome":"Sociedade Simples em Nome Coletivo"
+    },
+    {
+        "codigo":2267,
+        "nome":"Sociedade Simples em Comandita Simples"
+    },
+    {
+        "codigo":2275,
+        "nome":"Empresa Binacional"
+    },
+    {
+        "codigo":2283,
+        "nome":"Consórcio de Empregadores"
+    },
+    {
+        "codigo":2291,
+        "nome":"Consórcio Simples"
+    },
+    {
+        "codigo":2305,
+        "nome":"Empresa Individual de Responsabilidade Limitada (de Natureza Empresária)"
+    },
+    {
+        "codigo":2313,
+        "nome":"Empresa Individual de Responsabilidade Limitada (de Natureza Simples)"
+    },
+    {
+        "codigo":2321,
+        "nome":"Sociedade Unipessoal de Advocacia"
+    },
+    {
+        "codigo":2330,
+        "nome":"Cooperativas de Consumo"
+    },
+    {
+        "codigo":2348,
+        "nome":"Empresa Simples de Inovação"
+    },
+    {
+        "codigo":3034,
+        "nome":"Serviço Notarial e Registral (Cartório)"
+    },
+    {
+        "codigo":3069,
+        "nome":"Fundação Privada"
+    },
+    {
+        "codigo":3077,
+        "nome":"Serviço Social Autônomo"
+    },
+    {
+        "codigo":3085,
+        "nome":"Condomínio Edilício"
+    },
+    {
+        "codigo":3107,
+        "nome":"Comissão de Conciliação Prévia"
+    },
+    {
+        "codigo":3115,
+        "nome":"Entidade de Mediação e Arbitragem"
+    },
+    {
+        "codigo":3131,
+        "nome":"Entidade Sindical"
+    },
+    {
+        "codigo":3204,
+        "nome":"Estabelecimento, no Brasil, de Fundação ou Associação Estrangeiras"
+    },
+    {
+        "codigo":3212,
+        "nome":"Fundação ou Associação Domiciliada no Exterior"
+    },
+    {
+        "codigo":3220,
+        "nome":"Organização Religiosa"
+    },
+    {
+        "codigo":3239,
+        "nome":"Comunidade Indígena"
+    },
+    {
+        "codigo":3247,
+        "nome":"Fundo Privado"
+    },
+    {
+        "codigo":3255,
+        "nome":"Órgão de Direção Nacional de Partido Político"
+    },
+    {
+        "codigo":3263,
+        "nome":"Órgão de Direção Regional de Partido Político"
+    },
+    {
+        "codigo":3271,
+        "nome":"Órgão de Direção Local de Partido Político"
+    },
+    {
+        "codigo":3280,
+        "nome":"Comitê Financeiro de Partido Político"
+    },
+    {
+        "codigo":3298,
+        "nome":"Frente Plebiscitária ou Referendária"
+    },
+    {
+        "codigo":3301,
+        "nome":"Organização Social (OS)"
+    },
+    {
+        "codigo":3328,
+        "nome":"Plano de Benefícios de Previdência Complementar Fechada"
+    },
+    {
+        "codigo":3999,
+        "nome":"Associação Privada"
+    },
+    {
+        "codigo":4014,
+        "nome":"Empresa Individual Imobiliária"
+    },
+    {
+        "codigo":4090,
+        "nome":"Candidato a Cargo Político Eletivo"
+    },
+    {
+        "codigo":4120,
+        "nome":"Produtor Rural (Pessoa Física)"
+    },
+    {
+        "codigo":5010,
+        "nome":"Organização Internacional"
+    },
+    {
+        "codigo":5029,
+        "nome":"Representação Diplomática Estrangeira"
+    },
+    {
+        "codigo":5037,
+        "nome":"Outras Instituições Extraterritoriais"
+    },
+    {
+        "codigo":8885,
+        "nome":"Natureza Jurídica não informada"
+    }
+]
